@@ -6,3 +6,5 @@ Youssef Gouiaa 3ème BI A01## Technologies
 - Indisponible et tarif > 50 DT : fond gris et tarif rouge barre
 ## Intents implicites
 - Appel, carte et devis, avec verification resolveActivity
+## Lancement
+- Ouvrir le projet dans Android Studio et lancer sur un emulateur
